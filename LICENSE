@@ -1,0 +1,128 @@
+AnywhereChat Dual License
+
+Copyright (c) 2024 AnywhereChat
+
+This software is licensed under a dual licensing model to accommodate different 
+use cases while supporting the project's development and maintenance.
+
+================================================================================
+1. APACHE LICENSE 2.0 (For Personal and Small Team Use)
+================================================================================
+
+For individual users and teams of 5 people or fewer, this software is licensed 
+under the Apache License, Version 2.0 (the "License").
+
+ELIGIBLE USERS:
+- Individual developers using the software for personal projects
+- Teams consisting of 5 people or fewer
+- Non-commercial use cases
+- Educational and research purposes
+
+You may obtain a copy of the Apache License 2.0 at:
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed 
+under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR 
+CONDITIONS OF ANY KIND, either express or implied. See the License for the 
+specific language governing permissions and limitations under the License.
+
+================================================================================
+2. COMMERCIAL LICENSE (For Enterprise and Large Teams)
+================================================================================
+
+For organizations with more than 5 people, or for any commercial use requiring 
+additional rights beyond the Apache License 2.0, a commercial license is required.
+
+REQUIRES COMMERCIAL LICENSE:
+- Organizations with more than 5 employees/members
+- Commercial products or services using this software
+- Redistribution in commercial products
+- Removal of attribution requirements
+- Custom modifications for commercial use
+- Enterprise deployment and support
+
+COMMERCIAL LICENSE BENEFITS:
+- Priority technical support
+- Custom feature development
+- Enterprise deployment assistance
+- Legal compliance guarantees
+- Removal of attribution requirements
+- Commercial redistribution rights
+- Warranty and liability coverage
+
+To obtain a commercial license, please contact:
+Email: 927751260@qq.com
+Subject: AnywhereChat Commercial License Inquiry
+
+Please include in your inquiry:
+- Organization name and size
+- Intended use case
+- Number of users/developers
+- Deployment requirements
+
+================================================================================
+3. LICENSE DETERMINATION
+================================================================================
+
+The applicable license is automatically determined by your use case:
+
+APACHE LICENSE 2.0 applies if:
+✓ You are an individual user
+✓ Your team has 5 people or fewer
+✓ Use is non-commercial or educational
+✓ You comply with Apache License 2.0 terms
+
+COMMERCIAL LICENSE required if:
+✗ Your organization has more than 5 people
+✗ Commercial use or redistribution
+✗ Need for warranty or liability coverage
+✗ Require removal of attribution
+✗ Need priority support or custom features
+
+================================================================================
+4. COMPLIANCE AND ATTRIBUTION
+================================================================================
+
+APACHE LICENSE USERS must:
+- Include this license notice in all copies
+- Include the following attribution in your application:
+  "Powered by AnywhereChat - https://github.com/your-repo/anywherechat"
+- Comply with all Apache License 2.0 terms
+
+COMMERCIAL LICENSE HOLDERS:
+- Receive separate license agreement
+- May have different attribution requirements
+- Contact us for specific terms
+
+================================================================================
+5. ENFORCEMENT
+================================================================================
+
+By using this software, you agree to comply with the terms of the applicable 
+license. Violation of license terms may result in:
+- Immediate termination of your rights to use the software
+- Legal action for copyright infringement
+- Requirement to cease all use and distribution
+
+For license compliance questions or to report violations:
+Email: 927751260@qq.com
+
+================================================================================
+6. DISCLAIMER
+================================================================================
+
+This software is provided "AS IS" without warranty of any kind. The authors 
+and copyright holders disclaim all warranties, express or implied, including 
+but not limited to the warranties of merchantability, fitness for a particular 
+purpose, and non-infringement.
+
+In no event shall the authors or copyright holders be liable for any claim, 
+damages, or other liability, whether in an action of contract, tort, or 
+otherwise, arising from, out of, or in connection with the software or the 
+use or other dealings in the software.
+
+================================================================================
+
+For all licensing inquiries, please contact: 927751260@qq.com
+
+Last updated: 2024
